@@ -12,6 +12,9 @@ GoogleMapSDKは[Google Maps for Flutter](https://pub.dev/packages/google_maps_fl
 - 地図にマーカーを表示する
 - 地図に線を引く
 
+詳細等は以下のサイトから確認できる．
+参考：[Maps SDK for Android](https://developers.google.com/maps/documentation/android-sdk?hl=ja)
+
 # API使用方法
 ## distancematrixAPI
 複数地点間をまとめてルート検索し，ルート距離と所要時間を取得することができるAPI．  
