@@ -12,7 +12,7 @@ GoogleMapSDKは[Google Maps for Flutter](https://pub.dev/packages/google_maps_fl
 - 地図にマーカーを表示する
 - 地図に線を引く
 
-詳細等は以下のサイトから確認できる．
+詳細等は以下のサイトから確認できる．  
 参考：[Maps SDK for Android](https://developers.google.com/maps/documentation/android-sdk?hl=ja)
 
 # API使用方法
@@ -31,7 +31,8 @@ https://maps.googleapis.com/maps/api/distancematrix/json?parameters
 - Response
     - distance：距離
     - duration：時間
-リクエストやレスポンスの詳細は，以下のサイトで確認できる．
+
+リクエストやレスポンスの詳細は，以下のサイトで確認できる．  
 参考：[Distance Matrix](https://developers.google.com/maps/documentation/distance-matrix/distance-matrix)
 
 ## Place Details API
@@ -48,7 +49,8 @@ https://maps.googleapis.com/maps/api/place/details/json?parameters
     - fields：請求カテゴリ．指定しない場合，一番高価なAtmosphereでレスポンスが返ってくる．
     - language
     - region
-レスポンスの情報の詳細などは以下のサイトから確認できる．
+
+レスポンスの情報の詳細などは以下のサイトから確認できる．  
 参考：[Place Details](https://developers.google.com/maps/documentation/places/web-service/details)
 
 ## Nearby Search API
@@ -64,7 +66,8 @@ https://maps.googleapis.com/maps/api/place/nearbysearch/json?parameters
     - keyword
     - language
     - radius：場所の結果を返す半径（メートル単位）
-リクエストやレスポンスの詳細は，以下のサイトから確認できる．
+
+リクエストやレスポンスの詳細は，以下のサイトから確認できる．  
 参考：[Place Details](https://developers.google.com/maps/documentation/places/web-service/search-nearby)
 
 ## 画像取得方法
