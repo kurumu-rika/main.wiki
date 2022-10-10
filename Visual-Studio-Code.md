@@ -10,3 +10,13 @@
 ## 改行コード
 改行コードをCRLF（デフォルト）からLFに変更する方法は以下の通り．  
 [Visual Studio Codeで改行をCRLFで保存してしまう。LFに変える方法。](https://tadtadya.com/vs-code-settings-files-eol/)
+
+## オススメ拡張機能
+### vscode-icons
+各フォルダ、ファイルにアイコンがつく
+### zenkaku
+全角スペースをハイライトする
+### indent-rainbow
+インデントに色付けする
+### Code Spell Checker
+英単語のミスを指摘する
