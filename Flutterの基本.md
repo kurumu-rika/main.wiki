@@ -41,7 +41,7 @@ Dartの特徴は以下の通りである．
 躓いた点は以下のとおりである．
 - 手順通りにやると，`Android toolchain`が`[!]`になる．（記事にも書いてある）
   - `flutter --andloid-licenses`コマンドを入力して解決みたいなことを書いているが，そのコマンドを入力するとエラーが出る．
-  - コマンド入力後のエラーをGoogle検索すると，対処法が出てきた．（なにしたか忘れた）
+  - コマンド入力後のエラーをGoogle検索すると，対処法が出てきた．[cmdline-tools component is missing](https://qiita.com/kenbu/items/f27663234717952ca9a4)
 - パスを指定するところがあるが，一度再起動しないと反映されない．（パスがないみたいなエラーが出た）
 - VScodeから`Create Android Emurator`をすることができなかった．
   - Android Studioから新規作成したらうまくできた．
