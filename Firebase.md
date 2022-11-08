@@ -16,3 +16,13 @@ Google認証を使用するには，端末のフィンガープリントを登�
 プロジェクトの概要の横の歯車アイコン > プロジェクトの設定 > マイアプリ  
 ![image](https://user-images.githubusercontent.com/58753948/192071303-620037cd-b775-4719-b830-de240aebec71.png)
 1. google-service.json をダウンロードし，新たに設定する
+
+# iOS
+## GoogleService-Info.plistの配置
+firebase→プロジェクトの設定→AppleアプリからGoogleService-Info.plistをダウンロード  
+Xcodeで該当プロジェクトのiOSディレクトリ配下Runner.xcodeprojを開く。Runnerディレクトリ配下にGoogleService-Info.plistを配置  
+
+## 認証(firebase Authentication)の設定
+[FlutterへFirebase AuthenticationとGoogle Sign-Inで簡単にログイン機能を実装](https://zenn.dev/welchi/articles/firebase-auth)
+上記参照。vscodeで該当プロジェクト配下ios/Runner/Info.plistを開いて、下記のコードを追加。
+reversed client IDはGoogleService-Info.plistに記載されている。
