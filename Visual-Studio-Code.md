@@ -1,7 +1,10 @@
 # セットアップ
 ## インストール
+### windows
 インストール手順は以下の通り．  
-[Visual Studio Codeのダウンロードとインストール](https://www.javadrive.jp/vscode/install/index1.html)
+[Visual Studio Codeのダウンロードとインストール](https://www.javadrive.jp/vscode/install/index1.html)  
+### Mac
+[VSCodeをgitとGitHubと連携してみる for Mac](https://note.com/cd_ss_829/n/n4e7d80723381#WrRrq)  
 
 ## 日本語化
 日本語化の手順は以下の通り．  
