@@ -37,6 +37,7 @@ Dartの特徴は以下の通りである．
 - 発展途上の段階
 
 # 環境構築
+## Android
 [やるぜ！Flutter！　VSCodeで環境構築編](https://qiita.com/apricotcomic/items/7ff53950e10fcff212d2)を参考にして環境構築をする．
 躓いた点は以下のとおりである．
 - 手順通りにやると，`Android toolchain`が`[!]`になる．（記事にも書いてある）
@@ -46,8 +47,26 @@ Dartの特徴は以下の通りである．
 - VScodeから`Create Android Emurator`をすることができなかった．
   - Android Studioから新規作成したらうまくできた．
 
+## iOS
+下記サイトの通りiOS環境構築を進めていく。  
+[VS CodeとXcodeでFlutterの開発環境を構築してみた](https://dev.classmethod.jp/articles/vscode-xcode-flutter/)  
+VS code：開発環境、windows同様flutter runなど利用可能  
+Xcode：Android Studioのイメージ、導入するとiOSのsimulatorが利用可能となる  
+
+1. パスを通す
+macOS Catalina(2019年)以降のmacOSではデフォルトのターミナルがbashからzshとなっている。(echo $SHELLで確認可能)  
+zshのターミナルではflutterのパスを下記のように通す。※各自、flutterを配置した場所にパスを通す。  
+echo 'export PATH="/XXXX/flutter/bin:$PATH"' >> ~/.zprofile  
+which flutterで上記のパスが出てくることを確認。  
+
+1. CocoaPodsをインストール
+xcodeインストール時点ではCocoaPodsがインストールされていない  
+$ sudo gem install cocoapods  
+$ pod setup  
+
 # エミュレータ操作方法
 ## 現在地の変更方法
+### Android
 1. エミュレータのスマホ画面の隣にあるメニューの「・・・」をクリックする．  
 ![image](https://user-images.githubusercontent.com/58753948/173221673-8c0c7634-3d1d-41a9-a106-3597f48b7745.png)
 1. 「Enable GPS signal」をONにする．（ONになっているならそのまま）  
@@ -62,6 +81,8 @@ Dartの特徴は以下の通りである．
 ![image](https://user-images.githubusercontent.com/58753948/173221927-13919851-f48c-4ef7-952a-43a1a507c02a.png)
 1. ピンのマークが現在地を示すマークに変わったら，現在地の変更が完了．  
 ![image](https://user-images.githubusercontent.com/58753948/173221958-4bfc7c07-dfb1-4726-b884-ca85062cdc66.png)
+### iOS
+[iOS Simulator での現在位置の設定をすると捗る](https://qiita.com/mattak/items/420039c674fe4392a647)  
 
 # Android実機でのデバッグ/インストール方法
 ## デバッグ方法
