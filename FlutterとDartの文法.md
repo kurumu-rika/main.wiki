@@ -38,3 +38,9 @@ final _変数 = クラス名(
   D: const [],
 );
 ```
+
+# 位置情報の許可
+## iOS
+geolocatorを利用することで位置情報を取得できる。ユーザに位置情報取得の許可を表示する設定は下記の通り。  
+[スマホの位置情報を取得するやり方](https://zenn.dev/namioto/articles/3abb0ccf8d8fb6)
+
