@@ -140,8 +140,13 @@ piyo
 [google](http://www.google.co.jp/)
 
 # 画像
+## リサイズなし(githubのGUIで設定するとこちらになる)
 ```
 ![alt](画像URL)
+```
+## リサイズあり
+```
+<img src="画像のURL" width="画像サイズ(例:320px)">
 ```
 
 # テーブル
