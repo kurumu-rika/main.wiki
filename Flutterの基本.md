@@ -120,12 +120,12 @@ flutter install -d 端末識別番号
 ![image](https://user-images.githubusercontent.com/58753948/176999219-dc5b25e3-f8c5-48e1-955e-dad6533c5382.png)
 
 # iOS実機でのデバッグ/インストール方法 
-iPhoneにアプリをインストールする方法については下記サイトを参考に実施した。 
-[Mac(M1)で作ったFlutterアプリを実機iPhoneにインストールする](https://qiita.com/smiler5617/items/f7e89a5ed0405226eaa6) 
-vscodeからインストールのコマンドを打っているため、windows PCからでもインストールできる可能性はある。 
-その際、Xcodeで実施したRunner.xcodeprojへの設定を事前にマージしておく必要がある。 
-注意点 
-デバッグのときに「codesignは、キーチェーンに含まれる….を使用して署名しようとしています」というメッセージが出て、パスワードを求められた。Mac PCのパスワードを入力すると解除された。 
-[codesignは、キーチェーン](https://qiita.com/st43/items/65029dd6fcb316597b33) 
-同じ方法でインストールできない場合は、Codemagicなどのツールを利用する必要がありそう。 
-[【Mac不要】開発中のFlutter製アプリをiOSとAndroidに実機配備する手順 - Codemagic編](https://qiita.com/kami_teru/items/c7ed113d0ecdf7e48ff0) 
+iPhoneにアプリをインストールする方法については下記サイトを参考に実施した。  
+[Mac(M1)で作ったFlutterアプリを実機iPhoneにインストールする](https://qiita.com/smiler5617/items/f7e89a5ed0405226eaa6)  
+vscodeからインストールのコマンドを打っているため、windows PCからでもインストールできる可能性はある。  
+その際、Xcodeで実施したRunner.xcodeprojへの設定を事前にマージしておく必要がある。  
+注意点  
+デバッグのときに「codesignは、キーチェーンに含まれる….を使用して署名しようとしています」というメッセージが出て、パスワードを求められた。Mac PCのパスワードを入力すると解除された。  
+[codesignは、キーチェーン](https://qiita.com/st43/items/65029dd6fcb316597b33)  
+同じ方法でインストールできない場合は、Codemagicなどのツールを利用する必要がありそう。  
+[【Mac不要】開発中のFlutter製アプリをiOSとAndroidに実機配備する手順 - Codemagic編](https://qiita.com/kami_teru/items/c7ed113d0ecdf7e48ff0)  
