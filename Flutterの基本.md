@@ -124,7 +124,7 @@ iPhoneにアプリをインストールする方法については下記サイ�
 [Mac(M1)で作ったFlutterアプリを実機iPhoneにインストールする](https://qiita.com/smiler5617/items/f7e89a5ed0405226eaa6)  
 vscodeからインストールのコマンドを打っているため、windows PCからでもインストールできる可能性はある。  
 その際、Xcodeで実施したRunner.xcodeprojへの設定を事前にマージしておく必要がある。  
-注意点  
+ - 注意点  
 デバッグのときに「codesignは、キーチェーンに含まれる….を使用して署名しようとしています」というメッセージが出て、パスワードを求められた。Mac PCのパスワードを入力すると解除された。  
 [codesignは、キーチェーン](https://qiita.com/st43/items/65029dd6fcb316597b33)  
 同じ方法でインストールできない場合は、Codemagicなどのツールを利用する必要がありそう。  
