@@ -44,3 +44,21 @@ final _変数 = クラス名(
 geolocatorを利用することで位置情報を取得できる。ユーザに位置情報取得の許可を表示する設定は下記の通り。  
 [スマホの位置情報を取得するやり方](https://zenn.dev/namioto/articles/3abb0ccf8d8fb6)
 
+# Iconについて
+Flutterで使いたいアイコンを検索するときは↓から検索することができます。
+
+[Material Icons](https://fonts.google.com/icons?selected=Material+Icons)
+
+例えばダイアログにErrorアイコンを使いたいときはこんな感じで検索
+
+<img src="https://user-images.githubusercontent.com/97825480/210129380-1b1d47b0-8b13-4505-8e35-6abb98087e7a.png" width="320px">
+
+実装例をそのまま使って実装できます↓
+```
+icon: const Icon(Icons.error),
+```
+
+<img src="https://user-images.githubusercontent.com/97825480/210129471-81bf910b-32d8-4115-9e7b-7999be7e9e11.png" width="320px">
+
+元ネタ：
+[【Flutter】Flutterで使いたいアイコンを探す方法](https://zenn.dev/tama8021/articles/dbc931e23120bb)
