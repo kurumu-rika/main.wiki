@@ -106,7 +106,7 @@ Issue対応中にdevelopが更新されているときに，マージコンフ�
 1. `git merge develop`を実行して，最新化したローカルのdevelopブランチをマージする．  
 CONFLICTSにコンフリクト状態のファイルが出力されるので，それぞれ解消していく．
 1. `git add [path]`を実行して，コンフリクトを解消したファイルを指定してステージングする．
-1. `git commit -m "[fix] Marge Conflict"`を実行して，コミットをする．
+1. `git commit -m "[#issue_id][fix] Marge Conflict"`を実行して，コミットをする．
 1. `git push`を実行して，リモートにプッシュする．
 1. リモート側のマージGUIでコンフリクトが解消されていることを確認する．
 1. マージリクエストのAssigneeはコンフリクト解消によって，破壊的なコミットが発生していないか確認する．
